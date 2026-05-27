@@ -1,9 +1,5 @@
 # Hi, I'm Joe 👋
 
-I'm in the middle of a career pivot from operations into software, learning by building real things.
-
-This page is where my work lives. Right now there's **one project** below. Click into it to look around.
-
 ---
 
 ## 📍 How to read my GitHub
